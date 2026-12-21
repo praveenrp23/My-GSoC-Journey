@@ -22,6 +22,14 @@ Documenting my open-source contributions and merged PRs as I prepare for **Googl
 - [`notes/`](./notes/) — Quick reference notes on Git, linting, testing, and web standards
 - [`templates/`](./templates/) — Reusable templates for drafting issues and PRs
 
+## Repository Guide
+
+- [Contribution Log](CONTRIBUTIONS.md)
+- [Git & GitHub Quick Notes](notes/git-and-github.md)
+- [Open-Source Workflow Notes](notes/workflow-notes.md)
+- [Pull Request Template](templates/pr-template.md)
+- [Issue Template](templates/issue-template.md)
+
 ## Connect
 - GitHub: [@praveenrp23](https://github.com/praveenrp23)
 - LinkedIn: [Praveen R](https://linkedin.com/in/praveenrp23)
