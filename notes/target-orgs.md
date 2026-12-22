@@ -23,7 +23,7 @@ Shortlisted organizations matching my core stack (**HTML, CSS, JavaScript, Pytho
   ```
 - **Contribution & AI Policy:**
   - No need to wait for issue assignment; pick a `good-first-issue` and open a PR directly.
-  - **Do NOT use AI to generate your proposal** (strictly discouraged). AI-assisted coding is allowed, but you are responsible for every line of code and quality.
+  - **Do NOT use AI to generate proposal** , AI-assisted coding is allowed, but I am responsible for every line of code and quality.
 
 ---
 
@@ -57,4 +57,4 @@ Shortlisted organizations matching my core stack (**HTML, CSS, JavaScript, Pytho
 | **Local Setup** | Node.js v24 + Firebase Emulator | Docker (`docker compose up --build`) |
 | **Focus** | UX + AI + Accessibility dashboards | EdTech + Testing + Backend |
 
-*(Backup/Wildcard notes: Sugar Labs, AboutCode, OWASP, SageMath)*
+*(Backup: Sugar Labs, AboutCode, OWASP, SageMath)*
