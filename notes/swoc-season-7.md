@@ -19,9 +19,8 @@ Using SWoC Season 7 as a **low-pressure open-source practice ground** before foc
 ## Certificate Requirement
 - At least **2 merged PRs** into SWoC Season 7 approved participating projects.
 - Both PRs must be merged **within Jan 1 – Mar 30, 2027** and carry the **`SWoC` label / level** tag from the project maintainer.
-- *(Note: Earlier PR #2158 merged in Dec 2026 on FindMyGSoC will generally not count for Season 7.)*
 
 ## My Execution Plan
-- **Jan 1 – Jan 10:** Light check / pause (focus on **IITM BS Data Science Term 1 End-Term Exam** on Jan 10).
+- **Jan 1 – Jan 10:** Light check / pause.
 - **Jan 11 – Jan 17:** Target **2 small, genuine PRs** (e.g., on `FindMyGSoC` or beginner HTML/CSS/JS/Python repos) to secure the certificate early.
 - **Jan 18 onwards:** Shift primary open-source focus to **Uramaki LAB** and **Learning Unlimited** for GSoC 2027.
