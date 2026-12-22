@@ -4,7 +4,7 @@ Documenting my open-source contributions, merged PRs, notes, and preparation tow
 
 ## Tech Stack
 - **Core:** HTML, CSS, JavaScript, Python
-- **Learning Next:** Vue.js / Firebase (Uramaki LAB), Django / Pytest (Learning Unlimited)
+- **Learning Next:** React, TypeScript, Backend and Databases, Vue.js / Firebase (Uramaki LAB), Django / Pytest (Learning Unlimited)
 
 ## Repository Guide
 - [`CONTRIBUTIONS.md`](./CONTRIBUTIONS.md) — Log of my open-source contributions and merged PRs
@@ -19,6 +19,6 @@ Documenting my open-source contributions, merged PRs, notes, and preparation tow
 
 | Phase | Dates | Focus |
 | :--- | :--- | :--- |
-| **Phase 1: Core Foundation Sprint** | Dec 22, 2026 – Jan 17, 2027 | Finish HTML, CSS, JavaScript, Python basics + IITM BS Data Science End-Term Exam (Jan 10) + SWoC Season 7 (2 small merged PRs) |
+| **Phase 1: Core Foundation Sprint** | Dec 22, 2026 – Jan 17, 2027 | Finish HTML, CSS, JavaScript, Python basics + SWoC Season 7 (2 small merged PRs) |
 | **Phase 2: Local Setup & First PRs** | Jan 18 – Feb 18, 2027 | Learn required libraries, set up primary org locally, join community, aim for 2–4 quality PRs in Uramaki LAB / Learning Unlimited |
 | **Phase 3: Proposal & Selection** | Late Feb – Mar 2027 | Review official GSoC 2027 Org List & Ideas, draft proposal in own words, get mentor feedback, submit before deadline |
