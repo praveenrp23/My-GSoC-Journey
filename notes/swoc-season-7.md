@@ -2,19 +2,34 @@
 
 Using SWoC Season 7 as a **low-pressure open-source practice ground** before focusing fully on GSoC 2027 organizations.
 
-## Status
+## Status & Official Timeline
+<table>
+<tr>
+<td valign="top" width="65%">
+
+**Status**
 - **Role:** Contributor
 - **Registration Date:** December 22, 2026
 - **Badge / Roster Check:** https://www.swoc.in/badge (handle: `praveenrp23`)
 - **Official Website:** https://www.swoc.in/
 
-## Official Timeline
+<br>
+
+**Official Timeline**
+
 | Milestone | Date |
 | :--- | :--- |
 | Contributor Registration Closes | December 31, 2026 |
 | Coding Period Starts | January 1, 2027 |
 | Leaderboard Opens | January 5, 2027 |
 | Coding Period Ends | March 30, 2027 |
+
+</td>
+<td valign="middle" align="center" width="35%">
+<img src="../assets/swoc-season-7-badge.png" alt="SWoC Season 7 Contributor Badge - Praveen R" width="220">
+</td>
+</tr>
+</table>
 
 ## Certificate Requirement
 - At least **2 merged PRs** into SWoC Season 7 approved participating projects.
